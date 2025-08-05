@@ -1,6 +1,5 @@
 import React, { useState } from 'react'
 import './App.css'
-import Todo from './components/Weather'
 import Weather from './components/Weather'
 
 function App() {
